@@ -1,0 +1,6 @@
+{
+  "name": "Mona Fashion",
+  "description": "Mona Fashion — Luxury bespoke tailoring, couture gowns, and custom fashion atelier with direct WhatsApp order consultations and measurement experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
