@@ -21,18 +21,18 @@ export const Logo: React.FC<LogoProps> = ({
 
   const titleSizes = {
     sm: 'text-base tracking-[0.18em]',
-    md: 'text-lg sm:text-xl tracking-[0.2em]',
+    md: 'text-base min-[400px]:text-lg sm:text-xl tracking-[0.16em] min-[400px]:tracking-[0.2em]',
     lg: 'text-2xl sm:text-3xl tracking-[0.22em]',
   };
 
   const subtitleSizes = {
     sm: 'text-[8px] tracking-[0.25em]',
-    md: 'text-[9px] tracking-[0.28em]',
+    md: 'text-[9px] tracking-[0.28em] max-[399px]:hidden',
     lg: 'text-[11px] tracking-[0.3em]',
   };
 
   return (
-    <div className="flex items-center gap-3 select-none">
+    <div className="flex items-center gap-2 min-[400px]:gap-3 select-none">
       {/* Bespoke Luxury Atelier Emblem (Stylized Couture Scissors & Crown Diamond) */}
       <div
         className={`${iconSizes[size]} rounded-full flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105 ${

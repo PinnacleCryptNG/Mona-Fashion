@@ -99,7 +99,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               <a
                 id="mobile-quick-call"
                 href={`tel:${BRAND_INFO.phone}`}
-                className="p-2.5 rounded-full bg-white border border-[#D5CABB] text-[#171615] min-w-[44px] min-h-[44px] flex items-center justify-center"
+                className="p-2.5 rounded-full bg-white border border-[#D5CABB] text-[#171615] min-w-[44px] min-h-[44px] hidden min-[400px]:flex items-center justify-center"
                 aria-label="Call Atelier"
               >
                 <Phone className="w-4 h-4 text-[#8C6D37]" />
