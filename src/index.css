@@ -44,3 +44,8 @@
 
 
 
+
+/* iOS Safari zooms into form fields under 16px; keep them at 16px on phones and tablets */
+@media (max-width: 1024px) {
+  input, select, textarea { font-size: 16px !important; }
+}
